@@ -8,6 +8,12 @@ http://geant4.cern.ch/G4UsersDocuments/UsersGuides/ForApplicationDeveloper/html/
 Nice link to get the idea of ProposedSteplength Used by navigator  
 http://pdg.lbl.gov/2016/AtomicNuclearProperties/  
 
+Useful info Scintillators
+http://www.qsl.net/k/k0ff/PMT%20Base%20Project/PMT/organics_brochure_2001.pdf  
+https://www.science.mcmaster.ca/medphys/images/files/courses/4R06/note4.pdf  
+
+
+
 
 
 
