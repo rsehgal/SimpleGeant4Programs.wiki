@@ -11,6 +11,8 @@ http://pdg.lbl.gov/2016/AtomicNuclearProperties/
 Useful info for Scintillators  
 http://www.qsl.net/k/k0ff/PMT%20Base%20Project/PMT/organics_brochure_2001.pdf  
 https://www.science.mcmaster.ca/medphys/images/files/courses/4R06/note4.pdf  
+https://www-zeuthen.desy.de/lcdet/Feb_05_WS/talks/rd_lcdet_sim.pdf  
+
 
 
 
