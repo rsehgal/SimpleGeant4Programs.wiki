@@ -16,6 +16,20 @@ https://www-zeuthen.desy.de/lcdet/Feb_05_WS/talks/rd_lcdet_sim.pdf
 Tutorial about geant4 UserInterface commands  
 http://www.tunl.duke.edu/~tajima/geant4/pdf/jun2009b/1/UserInterface.pdf  
 
+Code to get information about Secondary
+http://hypernews.slac.stanford.edu/HyperNews/geant4/get/eventtrackmanage/1272/1.html
+` G4Track* theTrack = theStep->GetTrack();
+
+if ( theTrack->GetCurrentStepNumber() == 1 ) {
+   if (theTrack->GetParentID()>0 &&
+       theTrack->GetParticleDefinition() == G4Electron::ElectronDefinition()) {
+       //This is a secondary electron
+       G4double x  = theTrack->GetVertexPosition().x();
+       G4double y  = theTrack->GetVertexPosition().y();
+       G4double z  = theTrack->GetVertexPosition().z();
+   }
+}
+`
 
 
 
