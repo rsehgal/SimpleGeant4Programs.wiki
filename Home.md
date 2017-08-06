@@ -17,7 +17,8 @@ Tutorial about geant4 UserInterface commands
 http://www.tunl.duke.edu/~tajima/geant4/pdf/jun2009b/1/UserInterface.pdf  
 
 Code to get information about Secondary
-http://hypernews.slac.stanford.edu/HyperNews/geant4/get/eventtrackmanage/1272/1.html
+http://hypernews.slac.stanford.edu/HyperNews/geant4/get/eventtrackmanage/1272/1.html  
+
 ` G4Track* theTrack = theStep->GetTrack();
 
 if ( theTrack->GetCurrentStepNumber() == 1 ) {
